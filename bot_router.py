@@ -60,7 +60,7 @@ async def command_start_handler(message: Message):
 - Ingliz tili
 - Biologiya
 - Matematika
-- Fizika
+- Kimyo
 - Ona tili
 
 📲 Murojaat uchun: @astron_corp""",
